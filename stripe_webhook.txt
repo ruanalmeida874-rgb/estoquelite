@@ -1,0 +1,7 @@
+
+# Webhook Stripe (passos)
+# 1) Crie o endpoint no Dashboard: https://dashboard.stripe.com/test/webhooks
+# 2) Aponte para: https://API_BACKEND/webhooks/stripe
+# 3) Selecione os eventos: checkout.session.completed, invoice.paid, customer.subscription.updated, customer.subscription.deleted
+# 4) Copie o signing secret e cole em STRIPE_WEBHOOK_SECRET
+# 5) No backend, marque o usuário como 'premium' ao receber os eventos acima.
